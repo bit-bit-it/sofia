@@ -1,0 +1,217 @@
+/* Лендинг юридических услуг — Узбекистан. Цвета страны задаются переменными ниже. */
+:root {
+  --c-primary: #12324f;      /* основной: тёмно-синий */
+  --c-primary-2: #1d4a72;
+  --c-accent: #1f8a5b;       /* акцент для кнопок (зелёный) */
+  --c-accent-hover: #17704a;
+  --c-tg: #229ed9;           /* цвет Telegram */
+  --c-bg: #ffffff;
+  --c-bg-alt: #f4f6f8;
+  --c-text: #1b2430;
+  --c-muted: #55606e;
+  --c-border: #dde3ea;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(18, 50, 79, .08);
+  --max: 1120px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--c-text);
+  background: var(--c-bg);
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--c-primary-2); }
+a:hover { color: var(--c-primary); }
+:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+
+.container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+.skip-link { position: absolute; left: -9999px; top: 0; background: #fff; padding: 8px 12px; z-index: 100; }
+.skip-link:focus { left: 8px; top: 8px; }
+
+/* Шапка */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--c-border);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; }
+.logo { font-weight: 800; font-size: 1.1rem; color: var(--c-primary); text-decoration: none; letter-spacing: .2px; }
+.logo span { color: var(--c-accent); }
+.header-actions { display: flex; align-items: center; gap: 12px; }
+.lang-switch { display: flex; gap: 4px; }
+.lang-switch a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 44px; min-height: 44px; padding: 0 8px;
+  border: 1px solid var(--c-border); border-radius: 8px;
+  text-decoration: none; font-weight: 600; font-size: .9rem; color: var(--c-muted);
+}
+.lang-switch a[aria-current="true"] { background: var(--c-primary); border-color: var(--c-primary); color: #fff; }
+
+/* Кнопки */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 12px 22px;
+  border-radius: 10px; border: 2px solid transparent;
+  font: inherit; font-weight: 700; text-decoration: none; cursor: pointer;
+  transition: background-color .15s ease, transform .15s ease;
+}
+.btn svg { width: 22px; height: 22px; flex: none; }
+.btn-tg { background: var(--c-tg); color: #fff; }
+.btn-tg:hover { background: #1b87bb; color: #fff; }
+.btn-outline { background: transparent; border-color: currentColor; color: var(--c-primary); }
+.btn-outline:hover { background: var(--c-bg-alt); }
+.btn-lg { min-height: 56px; padding: 14px 28px; font-size: 1.08rem; }
+.btn-sm { min-height: 44px; padding: 8px 14px; font-size: .95rem; }
+.header-actions .btn-sm .btn-text { display: none; }
+
+/* Первый экран */
+.hero {
+  background: linear-gradient(180deg, var(--c-primary) 0%, var(--c-primary-2) 100%);
+  color: #fff; padding: 56px 0 64px;
+}
+.hero h1 { font-size: clamp(1.75rem, 4.5vw, 2.75rem); line-height: 1.2; margin: 0 0 16px; max-width: 18em; }
+.hero .lead { font-size: 1.12rem; max-width: 36em; margin: 0 0 28px; color: #e6edf4; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.hero .btn-outline { color: #fff; }
+.hero .btn-outline:hover { background: rgba(255,255,255,.1); }
+.hero .hint { margin: 14px 0 0; font-size: .95rem; color: #c9d6e3; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 28px 0 0; padding: 0; list-style: none; color: #e6edf4; font-size: .95rem; }
+.hero-badges li::before { content: "✓ "; color: #7fd6a8; font-weight: 700; }
+
+/* Секции */
+section { padding: 64px 0; }
+.section-alt { background: var(--c-bg-alt); }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.25; margin: 0 0 12px; color: var(--c-primary); }
+.section-intro { color: var(--c-muted); margin: 0 0 32px; max-width: 40em; }
+h3 { font-size: 1.12rem; margin: 0 0 8px; color: var(--c-primary); }
+
+.grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
+.card {
+  background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card p { margin: 0; color: var(--c-muted); }
+.card .icon { width: 40px; height: 40px; color: var(--c-accent); margin-bottom: 12px; }
+.price { margin-top: 10px !important; font-weight: 700; color: var(--c-text) !important; }
+
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 20px; }
+.steps li { position: relative; padding: 22px 22px 22px 76px; background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius); }
+.steps li::before {
+  counter-increment: step; content: counter(step);
+  position: absolute; left: 20px; top: 20px; width: 40px; height: 40px; border-radius: 50%;
+  background: var(--c-primary); color: #fff; font-weight: 800; display: grid; place-items: center;
+}
+.steps p { margin: 0; color: var(--c-muted); }
+
+.facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.facts li { padding-left: 32px; position: relative; }
+.facts li::before { content: ""; position: absolute; left: 0; top: .45em; width: 18px; height: 18px; border-radius: 50%; background: var(--c-accent); }
+
+.about { display: grid; gap: 24px; align-items: center; }
+.about-photo { width: 160px; height: 160px; border-radius: 50%; background: var(--c-bg-alt); border: 2px dashed var(--c-border); display: grid; place-items: center; color: var(--c-muted); font-size: .85rem; text-align: center; padding: 16px; }
+.todo { background: #fff6d6; border: 1px dashed #d9a400; border-radius: 6px; padding: 2px 6px; font-size: .9em; }
+
+.review { border-left: 4px solid var(--c-accent); }
+.review cite { display: block; margin-top: 12px; font-style: normal; font-weight: 600; color: var(--c-text); }
+
+/* FAQ */
+.faq details { background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius); margin-bottom: 12px; }
+.faq summary { cursor: pointer; padding: 18px 52px 18px 20px; font-weight: 700; list-style: none; position: relative; min-height: 44px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 20px; top: 14px; font-size: 1.5rem; color: var(--c-accent); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0; padding: 0 20px 18px; color: var(--c-muted); }
+
+/* Финальный призыв */
+.cta-final { background: var(--c-primary); color: #fff; text-align: center; }
+.cta-final h2 { color: #fff; }
+.cta-final p { color: #dbe5ee; max-width: 36em; margin: 0 auto 24px; }
+.cta-final .hero-cta { justify-content: center; }
+.cta-final .btn-outline { color: #fff; }
+.backup { margin-top: 18px !important; font-size: .95rem; }
+.backup a { color: #fff; }
+
+.privacy-note { margin-top: 32px; padding: 18px 20px; background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius); color: var(--c-muted); font-size: .95rem; }
+
+/* Подвал */
+.site-footer { background: #0c2238; color: #b9c6d3; padding: 40px 0 96px; font-size: .92rem; }
+.site-footer a { color: #fff; }
+.footer-grid { display: grid; gap: 24px; }
+.site-footer p { margin: 0 0 8px; }
+.disclaimer { border-top: 1px solid #23405c; margin-top: 24px; padding-top: 20px; }
+
+/* Плавающая кнопка Telegram (мобильные) */
+.float-tg {
+  position: fixed; right: 16px; bottom: 16px; z-index: 60;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: var(--c-tg); color: #fff; display: grid; place-items: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,.25);
+  opacity: 0; transform: translateY(20px); pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.float-tg svg { width: 30px; height: 30px; }
+.float-tg.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.no-js .float-tg { opacity: 1; transform: none; pointer-events: auto; }
+
+/* Простые страницы (privacy, 404) */
+.page { padding: 48px 0 64px; }
+.page h1 { color: var(--c-primary); font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.25; }
+.page h2 { font-size: 1.3rem; margin-top: 32px; }
+.page .container { max-width: 800px; }
+
+@media (min-width: 640px) {
+  .header-actions .btn-sm .btn-text { display: inline; }
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .about { grid-template-columns: 160px 1fr; }
+  .footer-grid { grid-template-columns: 2fr 1fr; }
+}
+@media (min-width: 960px) {
+  .hero { padding: 88px 0 96px; }
+  section { padding: 88px 0; }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .steps { grid-template-columns: repeat(4, 1fr); }
+  .float-tg { display: none; }
+  .site-footer { padding-bottom: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+
+/* Страница выбора языка */
+.center-page { min-height: 100vh; display: grid; place-items: center; text-align: center; }
+.center-page h1, .center-page .lead { margin-left: auto; margin-right: auto; }
+.center-page .hero-cta { justify-content: center; }
+
+/* Блок фиксированной цены */
+.price-band { padding: 0; background: transparent; }
+.price-inner {
+  display: grid; gap: 28px; align-items: center;
+  margin-top: -32px; position: relative;
+  background: #fff; border: 1px solid var(--c-border); border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(18, 50, 79, .14);
+  padding: 32px 24px;
+}
+.price-tag { text-align: center; padding: 24px 16px; border-radius: 16px; background: linear-gradient(160deg, var(--c-accent) 0%, #146b46 100%); color: #fff; }
+.price-label { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,.18); font-size: .85rem; font-weight: 700; }
+.price-tag h2 { color: #fff; margin: 14px 0 6px; font-size: clamp(1.25rem, 2.6vw, 1.6rem); }
+.price-big { margin: 0; line-height: 1.05; }
+.price-num { font-size: clamp(2.6rem, 8vw, 4rem); font-weight: 800; letter-spacing: -1px; white-space: nowrap; }
+.price-cur { font-size: 1.4rem; font-weight: 700; }
+.price-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 10px; }
+.price-list li { position: relative; padding-left: 30px; }
+.price-list li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #e3f4ec; color: var(--c-accent); font-weight: 800; font-size: .8rem; display: grid; place-items: center; }
+.price-note { color: var(--c-muted); font-size: .95rem; margin: 0 0 20px; }
+.price-band + section { padding-top: 64px; }
+@media (min-width: 760px) {
+  .price-inner { grid-template-columns: 340px 1fr; padding: 32px; margin-top: -44px; }
+}
