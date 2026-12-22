@@ -16,10 +16,11 @@
   <meta property="og:image" content="https://yurist-tm.pages.dev/assets/og-image.png">
   <meta property="og:locale" content="tk_TM">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#12324f">
+  <meta name="theme-color" content="#0b1f33">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
   <!-- TODO: подтверждение Яндекс Вебмастера и Google Search Console -->
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -129,7 +130,8 @@
 <a class="skip-link" href="#main">Esasy mazmuna geçmek</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="/tk/">Yur<span>Konsalt</span></a>
+    <a class="logo" href="/tk/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><span class="logo-text">Yur<span>Konsalt</span></span></a>
+    <nav class="main-nav" aria-label="Bölümler"><a href="#price">Baha</a><a href="#services">Hyzmatlar</a><a href="#how">Nähili işleýäris</a><a href="#faq">Soraglar</a></nav>
     <div class="header-actions">
       <nav class="lang-switch" aria-label="Dil"><a href="/tk/" hreflang="tk" lang="tk" aria-current="true">TK</a><a href="/ru/" hreflang="ru" lang="ru">RU</a></nav><a class="btn btn-tg btn-sm" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener" aria-label="Hukukçy bilen Telegram-da habarlaşmak"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg><span class="btn-text">Telegram</span></a>
     </div>
@@ -137,78 +139,121 @@
 </header>
 <main id="main">
 <section class="hero">
-  <div class="container">
-    <h1>Aşgabatda hukukçy: ýagdaýyňyzy seljerip, näme etmelidigini düşündirýäris</h1>
-    <p class="lead">Maşgala, ýaşaýyş jaý, zähmet we işewürlik meseleleri. Telegram-da ýazyň: hukukçy ýagdaýy öwrener, mümkinçilikler we töwekgelçilikler barada aýdyp berer we iş başlamazdan öň bahasyny aýdar.</p>
-    <div class="hero-cta">
-      <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Hukukçy bilen Telegram-da habarlaşmak</a>
-      <a class="btn btn-outline" href="tel:+993000000000">Jaň&nbsp;etmek</a>
+  <div class="container hero-grid">
+    <div>
+      <p class="kicker">Onlaýn hukukçy · Aşgabat</p>
+      <h1>Aşgabatda hukukçy: ýagdaýyňyzy seljerip, näme etmelidigini düşündirýäris</h1>
+      <p class="lead">Maşgala, ýaşaýyş jaý, zähmet we işewürlik meseleleri. Telegram-da ýazyň: hukukçy ýagdaýy öwrener, mümkinçilikler we töwekgelçilikler barada aýdyp berer we iş başlamazdan öň bahasyny aýdar.</p>
+      <div class="hero-cta">
+        <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Hukukçy bilen Telegram-da habarlaşmak</a>
+        <a class="btn btn-ghost btn-lg" href="tel:+993000000000">Jaň&nbsp;etmek</a>
+      </div>
+      <p class="hint">Ýagdaýy 2–3 sözlem bilen beýan ediň. Iş wagty: Db–An, 9:00–18:00.</p>
+      <ul class="hero-badges"><li>Türkmen we rus dillerinde</li><li>Şertnama we düşnükli baha</li><li>Gizlinlik</li></ul>
     </div>
-    <p class="hint">Ýagdaýy 2–3 sözlem bilen beýan ediň. Iş wagty: Db–An, 9:00–18:00.</p>
-    <ul class="hero-badges"><li>Resminamalaryň seljermesi — 525 manat</li><li>Türkmen we rus dillerinde</li><li>Şertnama we düşnükli baha</li><li>Gizlinlik</li></ul>
+    <figure class="chat" aria-label="Hat alyşmagyň mysaly">
+      <div class="chat-head"><span class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><div><div class="chat-name">Hukukçy YurKonsalt</div><div class="chat-status">iş wagtynda jogap berýär</div></div></div>
+      <div class="chat-body">
+        <p class="msg msg-out">Salam! Kärende şertnamasyna gol çekmezden öň barlatmak isleýärin.<time>10:02</time></p>
+        <p class="msg msg-in">Salam! Şertnamany faýl ýa-da surat görnüşinde iberiň. Seljermäniň bahasy 525 manat: töwekgelçilikleri seredip, nämäni düzetmelidigini aýdarys.<time>10:05</time></p>
+        <p class="msg msg-out msg-file"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 11-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg></b><span>document.pdf<small>1,2 MB</small></span></p>
+        <p class="msg msg-out">Faýly iberdim. Sag boluň!<time>10:06</time></p>
+      </div>
+      <figcaption class="chat-note">Hat alyşmagyň mysaly</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="price-band" id="price" aria-labelledby="price-title">
-  <div class="container price-inner">
-    <div class="price-tag">
-      <span class="price-label">Kesgitli baha</span>
-      <h2 id="price-title">Islendik resminamalaryň seljermesi</h2>
-      <p class="price-big"><span class="price-num">525</span> <span class="price-cur">manat</span></p>
-    </div>
-    <div class="price-body">
-      <ul class="price-list"><li>Şertnamany, kazyýete ýüzlenmäni, kazyýet kararyny ýa-da işiňize degişli beýleki resminamalary öwrenýäris</li><li>Töwekgelçilikleri we geljegi bahalandyrýarys</li><li>Düşnükli hereket meýilnamasyny berýäris</li></ul>
-      <p class="price-note">Seljerme üçin bir baha, gizlin goşmaça tölegsiz. Soňky iş aýratyn ylalaşylýar.</p>
-      <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Resminamalary seljermä ibermek</a>
+<div class="stats-wrap">
+  <div class="container">
+    <ul class="stats"><li><b>525<small>manat</small></b><span>seljerme üçin kesgitli baha</span></li><li><b>0</b><span>gizlin goşmaça töleg</span></li><li><b>2</b><span>dilde maslahat</span></li><li><b>9–18</b><span>Db–An, iş wagtynda jogap</span></li></ul>
+  </div>
+</div>
+
+<section class="price-section" id="price" aria-labelledby="price-title">
+  <div class="container">
+    <div class="price-card reveal">
+      <div class="price-tag">
+        <span class="price-label">Kesgitli baha</span>
+        <h2 id="price-title">Islendik resminamalaryň seljermesi</h2>
+        <p class="price-big"><span class="price-num">525</span> <span class="price-cur">manat</span></p>
+        <p class="price-sub">Seljerme üçin bir baha, gizlin goşmaça tölegsiz. Soňky iş aýratyn ylalaşylýar.</p>
+      </div>
+      <div class="price-body">
+        <h3>Seljermeden soň näme alarsyňyz</h3>
+        <ul class="get-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4"/></svg><div><strong>Ýazmaça netije</strong><span>Düşnükli dilde, hukuk jargonsyz.</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20L12 3ZM12 10v4M12 17h.01"/></svg><div><strong>Töwekgelçilikleriň sanawy</strong><span>Resminamalarda siziň üçin näme howply we näme üçin.</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM6 15V9a4 4 0 0 1 4-4h6M18 9v6a4 4 0 0 1-4 4H8"/></svg><div><strong>Hereket meýilnamasy</strong><span>Nämäni düzetmeli, nämäni talap etmeli we soňra nähili hereket etmeli.</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5ZM8 9h8M8 12h5"/></svg><div><strong>Soraglara jogaplar</strong><span>Seljermeden soň jikme-jiklikleri Telegram-da anyklaýarys.</span></div></li></ul>
+        <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Resminamalary seljermä ibermek</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="services">
+<section class="section-alt" id="docs">
   <div class="container">
-    <h2>Haýsy meselelerde kömek edýäris</h2>
-    <p class="section-intro">Soňky işiň bahasyny resminamalary öwrenenimizden soň aýdýarys we şertnamada berkidýäris.</p>
+    <div class="section-head reveal"><h2>Seljermä näme iberip bolar</h2></div>
+    <ul class="docs reveal"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Kärende şertnamasy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Satyn alyş-satuw şertnamasy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Karz şertnamasy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Zähmet şertnamasy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Nika şertnamasy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Kazyýet arzasy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Kazyýetiň karary</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Talapnama</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Dilhat</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Miras resminamalary</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Kompaniýanyň tertipnamasy we şertnamalary</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Döwlet edarasyndan hat</li></ul>
+    <p class="docs-note">Resminamaňyz sanawda ýokmy? Ýazyň: islendik diýen ýaly resminamany şol bahadan barlap bolýar.</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="container">
+    <div class="section-head center reveal"><h2>Näme üçin bir baha amatly</h2></div>
+    <div class="compare">
+      <div class="cmp-col cmp-bad reveal"><h3>Köplenç nähili bolýar</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span>«…-dan başlap» baha we her sahypa üçin goşmaça töleg</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span>Baha diňe jaňdan ýa-da baryp gelenden soň belli bolýar</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span>Edara baryp, nobat garaşmaly</span></li></ul></div>
+      <div class="cmp-col cmp-good reveal"><h3>Bizde nähili</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg><span>Seljerme üçin bir baha — 525 manat</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg><span>Baha resminamalary ibermezden öň belli</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg><span>Hemmesi onlaýn: öýden Telegram-a ýazýarsyňyz</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Haýsy meselelerde kömek edýäris</h2>
+      <p class="section-intro">Soňky işiň bahasyny resminamalary öwrenenimizden soň aýdýarys we şertnamada berkidýäris.</p>
+    </div>
     <div class="grid grid-3">
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm10 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-2a5 5 0 0 1 10 0v2M12 20v-2a5 5 0 0 1 10 0v2"/></svg><h3>Maşgala jedelleri</h3><p>Aýrylyşmak, aliment, emlägi bölmek, çagalar bilen aragatnaşyk tertibi.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>Gozgalmaýan emläk we miras</h3><p>Geleşikleri barlamak, mirasy resmileşdirmek, ýaşaýyş jaý jedelleri.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg><h3>Zähmet jedelleri</h3><p>Bikanun işden boşatmak, aýlyk tölenmezligi, işe dikeltmek.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V8l8-4 8 4v12M9 20v-5h6v5M8 11h.01M12 11h.01M16 11h.01"/></svg><h3>Işewürlik</h3><p>Hususy telekeçini we hojalyk jemgyýetini hasaba almak, şertnamalar, hukuk goldawy.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h18v10H3zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 10v4M18 10v4"/></svg><h3>Bergileri töletmek</h3><p>Talapnamalar, kazyýete ýüzlenmeler, kazyýet kararlaryny ýerine ýetirmek.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10h18L12 4 3 10ZM5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg><h3>Karzlar we banklar</h3><p>Banklar bilen jedeller, karz şertnamasyny barlamak.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3>Migrasiýa meseleleri</h3><p>Türkmenistandaky daşary ýurtlular üçin resminamalar, daşary ýurtda işleýän raýatlaryň meseleleri.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg><h3>Sarp edijileriň hukuklaryny goramak</h3><p>Harydy we puly yzyna gaýtarmak, hili pes hyzmatlar.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><h3>Kazyýete taýýarlyk</h3><p>Kazyýet üçin resminamalary taýýarlamak we işi goldamak.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm10 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-2a5 5 0 0 1 10 0v2M12 20v-2a5 5 0 0 1 10 0v2"/></svg><h3>Maşgala jedelleri</h3><p>Aýrylyşmak, aliment, emlägi bölmek, çagalar bilen aragatnaşyk tertibi.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>Gozgalmaýan emläk we miras</h3><p>Geleşikleri barlamak, mirasy resmileşdirmek, ýaşaýyş jaý jedelleri.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg><h3>Zähmet jedelleri</h3><p>Bikanun işden boşatmak, aýlyk tölenmezligi, işe dikeltmek.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V8l8-4 8 4v12M9 20v-5h6v5M8 11h.01M12 11h.01M16 11h.01"/></svg><h3>Işewürlik</h3><p>Hususy telekeçini we hojalyk jemgyýetini hasaba almak, şertnamalar, hukuk goldawy.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h18v10H3zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 10v4M18 10v4"/></svg><h3>Bergileri töletmek</h3><p>Talapnamalar, kazyýete ýüzlenmeler, kazyýet kararlaryny ýerine ýetirmek.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10h18L12 4 3 10ZM5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg><h3>Karzlar we banklar</h3><p>Banklar bilen jedeller, karz şertnamasyny barlamak.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3>Migrasiýa meseleleri</h3><p>Türkmenistandaky daşary ýurtlular üçin resminamalar, daşary ýurtda işleýän raýatlaryň meseleleri.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg><h3>Sarp edijileriň hukuklaryny goramak</h3><p>Harydy we puly yzyna gaýtarmak, hili pes hyzmatlar.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><h3>Kazyýete taýýarlyk</h3><p>Kazyýet üçin resminamalary taýýarlamak we işi goldamak.</p></article>
     </div>
   </div>
 </section>
 
-<section class="section-alt" id="how">
+<section id="how">
   <div class="container">
-    <h2>Biz nähili işleýäris</h2>
+    <div class="section-head reveal"><h2>Biz nähili işleýäris</h2></div>
     <ol class="steps">
-      <li><h3>Telegram-da ýazýarsyňyz</h3><p>Ýagdaýy gysgaça beýan edýärsiňiz, pasport maglumatlarsyz.</p></li>
-      <li><h3>Ýagdaýy bahalandyrýarys</h3><p>Takyklaýjy soraglary berýäris, mümkinçilikleri we töwekgelçilikleri düşündirýäris.</p></li>
-      <li><h3>Şertnama baglaşýarys</h3><p>Işiň göwrümini, möhletini we bahasyny berkidýäris.</p></li>
-      <li><h3>Işleýäris we hasabat berýäris</h3><p>Her ädim barada size habar berip durýarys.</p></li>
+      <li class="reveal"><h3>Telegram-da ýazýarsyňyz</h3><p>Ýagdaýy gysgaça beýan edýärsiňiz, pasport maglumatlarsyz.</p></li>
+      <li class="reveal"><h3>Ýagdaýy bahalandyrýarys</h3><p>Takyklaýjy soraglary berýäris, mümkinçilikleri we töwekgelçilikleri düşündirýäris.</p></li>
+      <li class="reveal"><h3>Şertnama baglaşýarys</h3><p>Işiň göwrümini, möhletini we bahasyny berkidýäris.</p></li>
+      <li class="reveal"><h3>Işleýäris we hasabat berýäris</h3><p>Her ädim barada size habar berip durýarys.</p></li>
     </ol>
   </div>
 </section>
 
-<section id="trust">
+<section class="section-alt" id="trust">
   <div class="container">
-    <h2>Näme üçin bize ynanýarlar</h2>
+    <div class="section-head reveal"><h2>Näme üçin bize ynanýarlar</h2></div>
     <ul class="facts">
-      <li>Ýazmaça şertnama esasynda işleýäris</li>
-      <li>Bahany iş başlamazdan öň aýdýarys</li>
-      <li>Türkmen we rus dillerinde maslahat berýäris</li>
-      <li>Gizlinligi saklaýarys</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Ýazmaça şertnama esasynda işleýäris</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Bahany iş başlamazdan öň aýdýarys</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Türkmen we rus dillerinde maslahat berýäris</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Gizlinligi saklaýarys</li>
     </ul>
   </div>
 </section>
 
-<section class="section-alt faq" id="faq">
+<section class="faq" id="faq">
   <div class="container">
-    <h2>Köp berilýän soraglar</h2>
+    <div class="section-head center reveal"><h2>Köp berilýän soraglar</h2></div>
+    <div class="faq-list">
     <details><summary>Maslahat näçe durýar?</summary><p>Islendik resminamalaryň seljermesi 525 manat durýar. Soňky işiň bahasy işe bagly: biz ony öňünden aýdýarys we şertnamada berkidýäris.</p></details>
     <details><summary>Onlaýn maslahat almak bolarmy?</summary><p>Hawa. Hat alyşmak we jaňlar Telegram arkaly, resminamalary elektron görnüşde ibermek bolýar. Aşgabatda ýüzbe-ýüz duşuşyk ylalaşyk boýunça mümkin.</p></details>
     <details><summary>Haýsy resminamalary taýýarlamaly?</summary><p>Ilkinji habarda resminamalar gerek däl. Hukukçy näme gerekdigini özi aýdar. Şertnama baglaşylýança pasport maglumatlaryny ibermäň.</p></details>
@@ -216,18 +261,19 @@
     <details><summary>Netijä kepil geçýärsiňizmi?</summary><p>Dogruçyl hukukçy kazyýet kararyna kepil geçip bilmeýär. Biz üns bilen işlemäge, geljegi we töwekgelçilikleri bahalandyrmaga we möhletleri berjaý etmäge kepil geçýäris.</p></details>
     <details><summary>Bu gizlinmi?</summary><p>Hawa. Siziň beren maglumatlaryňyz kanunda göz öňünde tutulan ýagdaýlardan başga halatlarda üçünji taraplara berilmeýär.</p></details>
     <details><summary>Telegram işlemese näme etmeli?</summary><p>Bize jaň ediň: +993 XX XX XX XX.</p></details>
+    </div>
     <p class="privacy-note">Saýt şahsy maglumatlary ýygnamaýar: bu ýerde formalar, cookie we hasaplaýjylar ýok. Hat alyşmak Telegram-da alnyp barylýar. <a href="/tk/privacy.html">Gizlinlik syýasaty</a></p>
   </div>
 </section>
 
 <section class="cta-final" id="contact">
   <div class="container">
-    <h2>Ýagdaýyňyz barada ýazyň</h2>
-    <p>Hukukçy resminamalary näçe ir görse, goranmak mümkinçilikleri şonça köp bolýar.</p>
-    <div class="hero-cta">
-      <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Hukukçy bilen Telegram-da habarlaşmak</a>
+    <div class="cta-box reveal">
+      <h2>Ýagdaýyňyz barada ýazyň</h2>
+      <p>Hukukçy resminamalary näçe ir görse, goranmak mümkinçilikleri şonça köp bolýar.</p>
+      <div class="hero-cta"><a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Hukukçy bilen Telegram-da habarlaşmak</a></div>
+      <p class="backup">Telegram ýokmy? Jaň ediň: <a href="tel:+993000000000">+993&nbsp;XX&nbsp;XX&nbsp;XX&nbsp;XX</a> <!-- TODO --></p>
     </div>
-    <p class="backup">Telegram ýokmy? Jaň ediň: <a href="tel:+993000000000">+993&nbsp;XX&nbsp;XX&nbsp;XX&nbsp;XX</a> <!-- TODO --></p>
   </div>
 </section>
 </main>
@@ -236,20 +282,28 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <p><strong>YurKonsalt</strong> — Aşgabatda hukuk hyzmatlary</p>
+        <a class="logo" href="/tk/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><span class="logo-text">Yur<span>Konsalt</span></span></a>
+        <p>Aşgabatda hukuk hyzmatlary</p>
         <p><span class="todo">Ýerine ýetiriji: TODO (ady, salgyt belgisi, ygtyýarnama ýa-da şahadatnama belgisi — bar bolsa)</span></p>
         <p><span class="todo">Salgysy: TODO, Aşgabat ş.</span></p>
       </div>
       <div>
-        <p><a href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener">Telegram</a></p>
-        <p><a href="tel:+993000000000">Jaň&nbsp;etmek:&nbsp;+993&nbsp;XX&nbsp;XX&nbsp;XX&nbsp;XX</a> <!-- TODO --></p>
-        <p><a href="/tk/privacy.html">Gizlinlik syýasaty</a></p>
+        <p class="footer-title">Bölümler</p>
+        <ul class="footer-links"><li><a href="/tk/#price">Baha</a></li><li><a href="/tk/#services">Hyzmatlar</a></li><li><a href="/tk/#how">Nähili işleýäris</a></li><li><a href="/tk/#faq">Soraglar</a></li></ul>
+      </div>
+      <div>
+        <p class="footer-title">Habarlaşmak</p>
+        <ul class="footer-links">
+          <li><a href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="tel:+993000000000">Jaň&nbsp;etmek:&nbsp;+993&nbsp;XX&nbsp;XX&nbsp;XX&nbsp;XX</a> <!-- TODO --></li>
+          <li><a href="/tk/privacy.html">Gizlinlik syýasaty</a></li>
+        </ul>
       </div>
     </div>
-    <p class="disclaimer">Saýtdaky maglumat köpçülikleýin teklip we hukuk maslahaty däldir. Maslahat ýüzlenilenden we işiň ýagdaýlary öwrenilenden soň berilýär.</p>
-    <p>© <span data-year>2026</span> YurKonsalt</p>
+    <p class="disclaimer">Saýtdaky maglumat köpçülikleýin teklip we hukuk maslahaty däldir. Maslahat ýüzlenilenden we işiň ýagdaýlary öwrenilenden soň berilýär.<br>© <span data-year>2026</span> YurKonsalt</p>
   </div>
 </footer>
+<div class="mobile-bar"><span>Seljerme — 525 manat</span><a class="btn btn-tg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Telegram</a></div>
 <script src="/assets/main.js" defer></script>
 </body>
 </html>

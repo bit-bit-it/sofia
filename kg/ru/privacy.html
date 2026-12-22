@@ -16,16 +16,18 @@
   <meta property="og:image" content="https://yurist-kg.pages.dev/assets/og-image.png">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#12324f">
+  <meta name="theme-color" content="#0b1f33">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
   <!-- TODO: подтверждение Яндекс Вебмастера и Google Search Console -->
+  <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="/ru/">ЮрК<span>онсалт</span></a>
+    <a class="logo" href="/ru/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><span class="logo-text">ЮрК<span>онсалт</span></span></a>
+    <nav class="main-nav" aria-label="Разделы"><a href="/ru/#price">Цена</a><a href="/ru/#services">Услуги</a><a href="/ru/#how">Как работаем</a><a href="/ru/#faq">Вопросы</a></nav>
     <div class="header-actions">
       <nav class="lang-switch" aria-label="Язык"><a href="/ky/privacy.html" hreflang="ky" lang="ky">KY</a><a href="/ru/privacy.html" hreflang="ru" lang="ru" aria-current="true">RU</a></nav><a class="btn btn-tg btn-sm" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener" aria-label="Написать юристу в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg><span class="btn-text">Telegram</span></a>
     </div>
@@ -53,20 +55,28 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <p><strong>ЮрКонсалт</strong> — Юридические услуги в Бишкеке</p>
+        <a class="logo" href="/ru/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><span class="logo-text">ЮрК<span>онсалт</span></span></a>
+        <p>Юридические услуги в Бишкеке</p>
         <p><span class="todo">Исполнитель: TODO (наименование, ИНН, номер лицензии или удостоверения, если есть)</span></p>
         <p><span class="todo">Адрес: TODO, г. Бишкек</span></p>
       </div>
       <div>
-        <p><a href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener">Telegram</a></p>
-        <p><a href="https://wa.me/996000000000" target="_blank" rel="noopener">WhatsApp: +996 XXX XXX XXX</a> <!-- TODO --></p>
-        <p><a href="/ru/privacy.html">Политика конфиденциальности</a></p>
+        <p class="footer-title">Разделы</p>
+        <ul class="footer-links"><li><a href="/ru/#price">Цена</a></li><li><a href="/ru/#services">Услуги</a></li><li><a href="/ru/#how">Как работаем</a></li><li><a href="/ru/#faq">Вопросы</a></li></ul>
+      </div>
+      <div>
+        <p class="footer-title">Связь</p>
+        <ul class="footer-links">
+          <li><a href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://wa.me/996000000000" target="_blank" rel="noopener">WhatsApp: +996&nbsp;XXX&nbsp;XXX&nbsp;XXX</a> <!-- TODO --></li>
+          <li><a href="/ru/privacy.html">Политика конфиденциальности</a></li>
+        </ul>
       </div>
     </div>
-    <p class="disclaimer">Информация на сайте не является публичной офертой и юридической консультацией. Консультация оказывается после обращения и изучения обстоятельств дела.</p>
-    <p>© <span data-year>2026</span> ЮрКонсалт</p>
+    <p class="disclaimer">Информация на сайте не является публичной офертой и юридической консультацией. Консультация оказывается после обращения и изучения обстоятельств дела.<br>© <span data-year>2026</span> ЮрКонсалт</p>
   </div>
 </footer>
+<div class="mobile-bar"><span>Анализ — 13 100 сомов</span><a class="btn btn-tg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Telegram</a></div>
 <script src="/assets/main.js" defer></script>
 </body>
 </html>

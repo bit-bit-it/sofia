@@ -16,10 +16,11 @@
   <meta property="og:image" content="https://yurist-kg.pages.dev/assets/og-image.png">
   <meta property="og:locale" content="ky_KG">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#12324f">
+  <meta name="theme-color" content="#0b1f33">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
   <!-- TODO: подтверждение Яндекс Вебмастера и Google Search Console -->
+  <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -129,7 +130,8 @@
 <a class="skip-link" href="#main">Негизги мазмунга өтүү</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="/ky/">ЮрК<span>онсалт</span></a>
+    <a class="logo" href="/ky/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><span class="logo-text">ЮрК<span>онсалт</span></span></a>
+    <nav class="main-nav" aria-label="Бөлүмдөр"><a href="#price">Баа</a><a href="#services">Кызматтар</a><a href="#how">Кантип иштейбиз</a><a href="#faq">Суроолор</a></nav>
     <div class="header-actions">
       <nav class="lang-switch" aria-label="Тил"><a href="/ky/" hreflang="ky" lang="ky" aria-current="true">KY</a><a href="/ru/" hreflang="ru" lang="ru">RU</a></nav><a class="btn btn-tg btn-sm" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener" aria-label="Юристке Telegram&#x27;да жазуу"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg><span class="btn-text">Telegram</span></a>
     </div>
@@ -137,78 +139,121 @@
 </header>
 <main id="main">
 <section class="hero">
-  <div class="container">
-    <h1>Бишкектеги юрист: кырдаалыңызды талдап, эмне кылуу керектигин түшүндүрөбүз</h1>
-    <p class="lead">Үй-бүлөлүк, турак жай, эмгек жана ишкердик маселелер. Telegram'га жазыңыз: юрист кырдаалды изилдеп, мүмкүнчүлүктөр менен тобокелдиктерди айтып берет жана иш башталганга чейин баасын билдирет.</p>
-    <div class="hero-cta">
-      <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Юристке Telegram'да жазуу</a>
-      <a class="btn btn-outline" href="https://wa.me/996000000000" target="_blank" rel="noopener">WhatsApp</a>
+  <div class="container hero-grid">
+    <div>
+      <p class="kicker">Онлайн юрист · Бишкек</p>
+      <h1>Бишкектеги юрист: кырдаалыңызды талдап, эмне кылуу керектигин түшүндүрөбүз</h1>
+      <p class="lead">Үй-бүлөлүк, турак жай, эмгек жана ишкердик маселелер. Telegram'га жазыңыз: юрист кырдаалды изилдеп, мүмкүнчүлүктөр менен тобокелдиктерди айтып берет жана иш башталганга чейин баасын билдирет.</p>
+      <div class="hero-cta">
+        <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Юристке Telegram'да жазуу</a>
+        <a class="btn btn-ghost btn-lg" href="https://wa.me/996000000000" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <p class="hint">Кырдаалды 2–3 сүйлөм менен жазыңыз. Иш убактысы: Дш–Жм, 9:00–18:00.</p>
+      <ul class="hero-badges"><li>Кыргыз жана орус тилдеринде</li><li>Келишим жана так баа</li><li>Купуялуулук</li></ul>
     </div>
-    <p class="hint">Кырдаалды 2–3 сүйлөм менен жазыңыз. Иш убактысы: Дш–Жм, 9:00–18:00.</p>
-    <ul class="hero-badges"><li>Документтерди талдоо — 13 100 сом</li><li>Кыргыз жана орус тилдеринде</li><li>Келишим жана так баа</li><li>Купуялуулук</li></ul>
+    <figure class="chat" aria-label="Кат алышуунун үлгүсү">
+      <div class="chat-head"><span class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><div><div class="chat-name">Юрист ЮрКонсалт</div><div class="chat-status">иш убактысында жооп берет</div></div></div>
+      <div class="chat-body">
+        <p class="msg msg-out">Саламатсызбы! Ижара келишимине кол коюудан мурун текшертким келет.<time>10:02</time></p>
+        <p class="msg msg-in">Саламатсызбы! Келишимди файл же сүрөт түрүндө жөнөтүңүз. Талдоонун баасы — 13 100 сом: тобокелдиктерди карап, эмнени оңдоо керектигин айтабыз.<time>10:05</time></p>
+        <p class="msg msg-out msg-file"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 11-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg></b><span>document.pdf<small>1,2 MB</small></span></p>
+        <p class="msg msg-out">Файлды жөнөттүм. Рахмат!<time>10:06</time></p>
+      </div>
+      <figcaption class="chat-note">Кат алышуунун үлгүсү</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="price-band" id="price" aria-labelledby="price-title">
-  <div class="container price-inner">
-    <div class="price-tag">
-      <span class="price-label">Белгиленген баа</span>
-      <h2 id="price-title">Каалаган документтерди талдоо</h2>
-      <p class="price-big"><span class="price-num">13 100</span> <span class="price-cur">сом</span></p>
-    </div>
-    <div class="price-body">
-      <ul class="price-list"><li>Келишимди, доо арызды, сот чечимин же ишиңизге тиешелүү башка документтерди изилдейбиз</li><li>Тобокелдиктерди жана келечекти баалайбыз</li><li>Түшүнүктүү аракет планын беребиз</li></ul>
-      <p class="price-note">Талдоо үчүн бир баа, жашыруун кошумча төлөмдөрсүз. Андан аркы иш өзүнчө макулдашылат.</p>
-      <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Документтерди талдоого жөнөтүү</a>
+<div class="stats-wrap">
+  <div class="container">
+    <ul class="stats"><li><b>13 100<small>сом</small></b><span>талдоого туруктуу баа</span></li><li><b>0</b><span>жашыруун кошумча төлөм</span></li><li><b>2</b><span>тилде кеңеш</span></li><li><b>9–18</b><span>Дш–Жм, иш убактысында жооп</span></li></ul>
+  </div>
+</div>
+
+<section class="price-section" id="price" aria-labelledby="price-title">
+  <div class="container">
+    <div class="price-card reveal">
+      <div class="price-tag">
+        <span class="price-label">Белгиленген баа</span>
+        <h2 id="price-title">Каалаган документтерди талдоо</h2>
+        <p class="price-big"><span class="price-num">13 100</span> <span class="price-cur">сом</span></p>
+        <p class="price-sub">Талдоо үчүн бир баа, жашыруун кошумча төлөмдөрсүз. Андан аркы иш өзүнчө макулдашылат.</p>
+      </div>
+      <div class="price-body">
+        <h3>Талдоодон кийин эмне аласыз</h3>
+        <ul class="get-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4"/></svg><div><strong>Жазуу жүзүндөгү корутунду</strong><span>Түшүнүктүү тилде, юридикалык жаргонсуз.</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20L12 3ZM12 10v4M12 17h.01"/></svg><div><strong>Тобокелдиктердин тизмеси</strong><span>Документтерде сиз үчүн эмне коркунучтуу жана эмне үчүн.</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM6 15V9a4 4 0 0 1 4-4h6M18 9v6a4 4 0 0 1-4 4H8"/></svg><div><strong>Иш-аракет планы</strong><span>Эмнени оңдоо, эмнени талап кылуу жана андан ары кантип аракет кылуу керек.</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5ZM8 9h8M8 12h5"/></svg><div><strong>Суроолорго жооптор</strong><span>Талдоодон кийин чоо-жайын Telegram аркылуу тактайбыз.</span></div></li></ul>
+        <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Документтерди талдоого жөнөтүү</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="services">
+<section class="section-alt" id="docs">
   <div class="container">
-    <h2>Кайсы маселелер боюнча жардам беребиз</h2>
-    <p class="section-intro">Андан аркы иштин баасын документтерди изилдегенден кийин айтабыз жана келишимде бекитебиз.</p>
+    <div class="section-head reveal"><h2>Талдоого эмнелерди жөнөтсө болот</h2></div>
+    <ul class="docs reveal"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Ижара келишими</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Сатып алуу-сатуу келишими</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Кредит келишими</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Эмгек келишими</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Нике келишими</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Доо арыз</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Соттун чечими</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Доо кат</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Тил кат</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Мурас документтери</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Компаниянын уставы жана келишимдери</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Мамлекеттик органдан кат</li></ul>
+    <p class="docs-note">Документиңиз тизмеде жокпу? Жазыңыз: дээрлик ар кандай документти ушул баада текшерсе болот.</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="container">
+    <div class="section-head center reveal"><h2>Эмне үчүн бир баа ыңгайлуу</h2></div>
+    <div class="compare">
+      <div class="cmp-col cmp-bad reveal"><h3>Көбүнчө кандай болот</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span>«…баштап» баа жана ар бир барак үчүн кошумча төлөм</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span>Баа чалуудан же келгенден кийин гана белгилүү</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span>Кеңсеге барып, кезек күтүү керек</span></li></ul></div>
+      <div class="cmp-col cmp-good reveal"><h3>Бизде кандай</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg><span>Талдоого бир баа — 13 100 сом</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg><span>Баа документтерди жөнөтүүдөн мурун белгилүү</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg><span>Баары онлайн: үйдөн Telegram'га жазасыз</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Кайсы маселелер боюнча жардам беребиз</h2>
+      <p class="section-intro">Андан аркы иштин баасын документтерди изилдегенден кийин айтабыз жана келишимде бекитебиз.</p>
+    </div>
     <div class="grid grid-3">
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm10 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-2a5 5 0 0 1 10 0v2M12 20v-2a5 5 0 0 1 10 0v2"/></svg><h3>Үй-бүлөлүк талаштар</h3><p>Ажырашуу, алимент, мүлктү бөлүштүрүү, балдар менен баарлашуу тартиби.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>Кыймылсыз мүлк жана мурас</h3><p>Бүтүмдөрдү текшерүү, мурасты тариздөө, турак жай талаштары.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg><h3>Эмгек талаштары</h3><p>Мыйзамсыз иштен бошотуу, эмгек акыны төлөбөө, ишке кайра алуу.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V8l8-4 8 4v12M9 20v-5h6v5M8 11h.01M12 11h.01M16 11h.01"/></svg><h3>Бизнес</h3><p>ЖИ жана ЖЧКны каттоо, келишимдер, юридикалык коштоо.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h18v10H3zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 10v4M18 10v4"/></svg><h3>Карыздарды өндүрүү</h3><p>Дооматтар, доо арыздар, сот чечимдерин аткаруу.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10h18L12 4 3 10ZM5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg><h3>Кредиттер жана банктар</h3><p>Банктар жана микрокаржы уюмдары менен талаштар, кредит келишимин текшерүү.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3>Миграция маселелери</h3><p>Кыргызстандагы чет өлкөлүктөр үчүн документтер, чет өлкөдө иштеген жарандардын маселелери.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg><h3>Керектөөчүлөрдүн укуктарын коргоо</h3><p>Товарды жана акчаны кайтаруу, сапатсыз кызматтар.</p></article>
-      <article class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><h3>Сотко даярдык</h3><p>Сот үчүн документтерди даярдоо жана ишти коштоо.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm10 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-2a5 5 0 0 1 10 0v2M12 20v-2a5 5 0 0 1 10 0v2"/></svg><h3>Үй-бүлөлүк талаштар</h3><p>Ажырашуу, алимент, мүлктү бөлүштүрүү, балдар менен баарлашуу тартиби.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>Кыймылсыз мүлк жана мурас</h3><p>Бүтүмдөрдү текшерүү, мурасты тариздөө, турак жай талаштары.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg><h3>Эмгек талаштары</h3><p>Мыйзамсыз иштен бошотуу, эмгек акыны төлөбөө, ишке кайра алуу.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V8l8-4 8 4v12M9 20v-5h6v5M8 11h.01M12 11h.01M16 11h.01"/></svg><h3>Бизнес</h3><p>ЖИ жана ЖЧКны каттоо, келишимдер, юридикалык коштоо.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h18v10H3zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 10v4M18 10v4"/></svg><h3>Карыздарды өндүрүү</h3><p>Дооматтар, доо арыздар, сот чечимдерин аткаруу.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10h18L12 4 3 10ZM5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg><h3>Кредиттер жана банктар</h3><p>Банктар жана микрокаржы уюмдары менен талаштар, кредит келишимин текшерүү.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3>Миграция маселелери</h3><p>Кыргызстандагы чет өлкөлүктөр үчүн документтер, чет өлкөдө иштеген жарандардын маселелери.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg><h3>Керектөөчүлөрдүн укуктарын коргоо</h3><p>Товарды жана акчаны кайтаруу, сапатсыз кызматтар.</p></article>
+      <article class="card reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><h3>Сотко даярдык</h3><p>Сот үчүн документтерди даярдоо жана ишти коштоо.</p></article>
     </div>
   </div>
 </section>
 
-<section class="section-alt" id="how">
+<section id="how">
   <div class="container">
-    <h2>Кантип иштейбиз</h2>
+    <div class="section-head reveal"><h2>Кантип иштейбиз</h2></div>
     <ol class="steps">
-      <li><h3>Telegram'га жазасыз</h3><p>Кырдаалды кыскача жазасыз, паспорт маалыматтарысыз.</p></li>
-      <li><h3>Кырдаалды баалайбыз</h3><p>Тактоочу суроолорду берип, мүмкүнчүлүктөрдү жана тобокелдиктерди түшүндүрөбүз.</p></li>
-      <li><h3>Келишим түзөбүз</h3><p>Иштин көлөмүн, мөөнөтүн жана баасын бекитебиз.</p></li>
-      <li><h3>Иштеп, отчет беребиз</h3><p>Ар бир кадам тууралуу кабардар кылып турабыз.</p></li>
+      <li class="reveal"><h3>Telegram'га жазасыз</h3><p>Кырдаалды кыскача жазасыз, паспорт маалыматтарысыз.</p></li>
+      <li class="reveal"><h3>Кырдаалды баалайбыз</h3><p>Тактоочу суроолорду берип, мүмкүнчүлүктөрдү жана тобокелдиктерди түшүндүрөбүз.</p></li>
+      <li class="reveal"><h3>Келишим түзөбүз</h3><p>Иштин көлөмүн, мөөнөтүн жана баасын бекитебиз.</p></li>
+      <li class="reveal"><h3>Иштеп, отчет беребиз</h3><p>Ар бир кадам тууралуу кабардар кылып турабыз.</p></li>
     </ol>
   </div>
 </section>
 
-<section id="trust">
+<section class="section-alt" id="trust">
   <div class="container">
-    <h2>Эмне үчүн бизге ишенишет</h2>
+    <div class="section-head reveal"><h2>Эмне үчүн бизге ишенишет</h2></div>
     <ul class="facts">
-      <li>Жазуу жүзүндөгү келишим менен иштейбиз</li>
-      <li>Бааны иш башталганга чейин айтабыз</li>
-      <li>Кыргыз жана орус тилдеринде кеңеш беребиз</li>
-      <li>Купуялуулукту сактайбыз</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Жазуу жүзүндөгү келишим менен иштейбиз</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Бааны иш башталганга чейин айтабыз</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Кыргыз жана орус тилдеринде кеңеш беребиз</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"/></svg>Купуялуулукту сактайбыз</li>
     </ul>
   </div>
 </section>
 
-<section class="section-alt faq" id="faq">
+<section class="faq" id="faq">
   <div class="container">
-    <h2>Көп берилүүчү суроолор</h2>
+    <div class="section-head center reveal"><h2>Көп берилүүчү суроолор</h2></div>
+    <div class="faq-list">
     <details><summary>Кеңеш канча турат?</summary><p>Каалаган документтерди талдоо 13 100 сом турат. Андан аркы иштин баасы ишке жараша: биз аны алдын ала айтып, келишимде бекитебиз.</p></details>
     <details><summary>Онлайн кеңеш алса болобу?</summary><p>Ооба. Кат алышуу жана чалуулар Telegram аркылуу, документтерди электрондук түрдө жөнөтсө болот. Бишкекте жеке жолугушуу — макулдашуу боюнча.</p></details>
     <details><summary>Кандай документтерди даярдаш керек?</summary><p>Биринчи билдирүүдө документтер керек эмес. Юрист эмне керек экенин өзү айтат. Келишим түзүлгөнгө чейин паспорт маалыматтарын жөнөтпөңүз.</p></details>
@@ -216,18 +261,19 @@
     <details><summary>Натыйжага кепилдик бересизби?</summary><p>Чынчыл юрист сот чечимине кепилдик бере албайт. Биз кылдат иштөөгө, келечекти жана тобокелдиктерди баалоого жана мөөнөттөрдү сактоого кепилдик беребиз.</p></details>
     <details><summary>Бул купуябы?</summary><p>Ооба. Сиз берген маалыматтар мыйзамда каралган учурлардан тышкары үчүнчү жактарга берилбейт.</p></details>
     <details><summary>Telegram иштебесе эмне кылуу керек?</summary><p>WhatsApp аркылуу жазыңыз же чалыңыз: +996 XXX XXX XXX.</p></details>
+    </div>
     <p class="privacy-note">Сайт жеке маалыматтарды чогултпайт: бул жерде формалар, cookie жана эсептегичтер жок. Кат алышуу Telegram'да жүргүзүлөт. <a href="/ky/privacy.html">Купуялуулук саясаты</a></p>
   </div>
 </section>
 
 <section class="cta-final" id="contact">
   <div class="container">
-    <h2>Кырдаалыңыз тууралуу жазыңыз</h2>
-    <p>Юрист документтерди канчалык эрте көрсө, коргонуу мүмкүнчүлүктөрү ошончолук көп болот.</p>
-    <div class="hero-cta">
-      <a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Юристке Telegram'да жазуу</a>
+    <div class="cta-box reveal">
+      <h2>Кырдаалыңыз тууралуу жазыңыз</h2>
+      <p>Юрист документтерди канчалык эрте көрсө, коргонуу мүмкүнчүлүктөрү ошончолук көп болот.</p>
+      <div class="hero-cta"><a class="btn btn-tg btn-lg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Юристке Telegram'да жазуу</a></div>
+      <p class="backup">Telegram жокпу? WhatsApp: <a href="https://wa.me/996000000000" target="_blank" rel="noopener">+996&nbsp;XXX&nbsp;XXX&nbsp;XXX</a> <!-- TODO --></p>
     </div>
-    <p class="backup">Telegram жокпу? WhatsApp: <a href="https://wa.me/996000000000" target="_blank" rel="noopener">+996 XXX XXX XXX</a> <!-- TODO --></p>
   </div>
 </section>
 </main>
@@ -236,20 +282,28 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <p><strong>ЮрКонсалт</strong> — Бишкектеги юридикалык кызматтар</p>
+        <a class="logo" href="/ky/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M7 21h10M4 7h16M12 3v4"/><path d="M4 7l-3 6a3 3 0 0 0 6 0L4 7Zm16 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg></span><span class="logo-text">ЮрК<span>онсалт</span></span></a>
+        <p>Бишкектеги юридикалык кызматтар</p>
         <p><span class="todo">Аткаруучу: TODO (аталышы, ИНН, лицензия же күбөлүк номери — бар болсо)</span></p>
         <p><span class="todo">Дареги: TODO, Бишкек ш.</span></p>
       </div>
       <div>
-        <p><a href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener">Telegram</a></p>
-        <p><a href="https://wa.me/996000000000" target="_blank" rel="noopener">WhatsApp: +996 XXX XXX XXX</a> <!-- TODO --></p>
-        <p><a href="/ky/privacy.html">Купуялуулук саясаты</a></p>
+        <p class="footer-title">Бөлүмдөр</p>
+        <ul class="footer-links"><li><a href="/ky/#price">Баа</a></li><li><a href="/ky/#services">Кызматтар</a></li><li><a href="/ky/#how">Кантип иштейбиз</a></li><li><a href="/ky/#faq">Суроолор</a></li></ul>
+      </div>
+      <div>
+        <p class="footer-title">Байланыш</p>
+        <ul class="footer-links">
+          <li><a href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://wa.me/996000000000" target="_blank" rel="noopener">WhatsApp: +996&nbsp;XXX&nbsp;XXX&nbsp;XXX</a> <!-- TODO --></li>
+          <li><a href="/ky/privacy.html">Купуялуулук саясаты</a></li>
+        </ul>
       </div>
     </div>
-    <p class="disclaimer">Сайттагы маалымат ачык оферта жана юридикалык кеңеш болуп саналбайт. Кеңеш кайрылгандан жана иштин жагдайлары изилденгенден кийин берилет.</p>
-    <p>© <span data-year>2026</span> ЮрКонсалт</p>
+    <p class="disclaimer">Сайттагы маалымат ачык оферта жана юридикалык кеңеш болуп саналбайт. Кеңеш кайрылгандан жана иштин жагдайлары изилденгенден кийин берилет.<br>© <span data-year>2026</span> ЮрКонсалт</p>
   </div>
 </footer>
+<div class="mobile-bar"><span>Талдоо — 13 100 сом</span><a class="btn btn-tg" href="https://t.me/TODO_TELEGRAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z"/></svg>Telegram</a></div>
 <script src="/assets/main.js" defer></script>
 </body>
 </html>
